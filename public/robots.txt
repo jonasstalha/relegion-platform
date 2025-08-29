@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private routes
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /dashboard/private/
+Disallow: /temp/
+Disallow: /*?*  # Block URLs with query parameters
+Disallow: /*?$ # Block URLs ending with ?
+
+# Allow crawling of important sections
+Allow: /prayers/
+Allow: /quran/
+Allow: /community/
+Allow: /blog/
+Allow: /articles/
+Allow: /resources/
+
+# Crawl-delay directive for rate limiting
+Crawl-delay: 10
+
+# Sitemap locations
+Sitemap: https://yourwebsite.com/sitemap.xml
+Sitemap: https://yourwebsite.com/blog-sitemap.xml
+Sitemap: https://yourwebsite.com/prayers-sitemap.xml 
